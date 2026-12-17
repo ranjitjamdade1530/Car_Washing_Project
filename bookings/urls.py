@@ -20,4 +20,5 @@ urlpatterns = [
     path('booking/<int:booking_id>/success/', views.booking_success, name='booking_success'),
     path('my-bookings/', views.my_bookings, name='my_bookings'),
     path('booking/<int:booking_id>/cancel/', views.cancel_booking, name='cancel_booking'),
-]
+    path('my-bookings/pdf/', views.download_bookings_pdf, name='download_bookings_pdf'),
+]   

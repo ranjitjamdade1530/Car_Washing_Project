@@ -16,9 +16,9 @@ class Service(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:
-        ordering = ['name']
+        ordering = ['name'] 
 
-    def __str__(self):
+    def __str__(self): 
         return self.name
 
 class Booking(models.Model):

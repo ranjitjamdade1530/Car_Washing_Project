@@ -1,7 +1,10 @@
 <!-- bookings/templates/bookings/my_bookings.html -->
 {% extends 'bookings/base.html' %}
 {% block content %}
-<h3>My Bookings</h3>
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h3 class="mb-0">My Bookings</h3>
+  <a href="{% url 'download_bookings_pdf' %}" class="btn btn-primary btn-sm">Download PDF</a>
+</div>
 <table class="table table-hover">
   <thead>
     <tr>
@@ -41,3 +44,4 @@
   </tbody>
 </table>
 {% endblock %}
+ 

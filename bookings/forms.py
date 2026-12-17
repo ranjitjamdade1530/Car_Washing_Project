@@ -14,7 +14,7 @@ class BookingForm(forms.ModelForm):
             'phone': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Your phone number'}),
             'notes': forms.Textarea(attrs={'rows':3, 'class': 'form-control'}),
         }
-
+ 
     def clean(self):
         cleaned = super().clean()
         date = cleaned.get('scheduled_date')
